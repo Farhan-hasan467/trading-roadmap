@@ -2,7 +2,7 @@
 
 A beginner-to-advanced roadmap for learning to trade, written in Bengali (with English trading terms). It shows where to start, what to study, and how to practise over a focused 3-month period using free YouTube resources.
 
-**📖 Read it:** [Trading Roadmap]([https://YOUR-USERNAME.github.io/trading-roadmap/TradingRoadmap.html](https://github.com/Farhan-hasan467/trading-roadmap/releases)
+
 
 ## Who is this for?
 
